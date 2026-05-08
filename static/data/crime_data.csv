@@ -1,0 +1,31 @@
+id,name,age,crime_year,crime_type,no_of_crimes,last_known_location,criminal_status,description,prompt,sketch_image
+1,Arjun Kumar,30,2022,Robbery,3,Chennai,At Large,Known for multiple jewelry store robberies in Chennai. Usually targets small shops during evening hours and intimidates shopkeepers.,Male around 30 years old with oval face and thick eyebrows,sketch_001.dat
+2,Ravi Patel,42,2021,Fraud,5,Mumbai,Under Investigation,Financial fraud specialist who scams small business owners through fake investment opportunities and forged documents.,Middle aged man with square face and moustache,sketch_002.dat
+3,Daniel Smith,25,2023,Pickpocketing,2,Delhi,At Large,Reported in several metro station pickpocket cases and often works in crowded areas targeting distracted commuters.,Young man with curly hair and narrow face,sketch_003.dat
+4,Prakash Nair,34,2020,Assault,4,Kochi,Arrested,Involved in multiple violent bar fights during nightlife events and recently arrested after a serious assault complaint.,Male with round face and small eyes,sketch_004.dat
+5,John Fernandes,40,2022,Drug Trafficking,6,Goa,At Large,Suspected distributor of narcotics in nightlife zones using club networks to move illegal substances.,Man with beard and oval face,sketch_005.dat
+6,Rahul Singh,26,2023,Burglary,3,Jaipur,At Large,Breaks into residential houses during late night hours and targets homes where owners are traveling.,Young male with narrow face and curly hair,sketch_006.dat
+7,Michael Dsouza,33,2019,Identity Theft,4,Bangalore,Under Investigation,Steals personal information from online platforms and uses stolen identities for financial fraud.,Man with oval face and medium hair,sketch_007.dat
+8,Sanjay Verma,35,2021,Highway Robbery,3,Hyderabad,At Large,Targets delivery drivers on highways and escapes quickly using motorcycles.,Male with sharp nose and short hair,sketch_008.dat
+9,Ahmed Khan,44,2018,Extortion,7,Mumbai,At Large,Associated with threatening shop owners and collecting protection money through intimidation.,Middle aged man with square jaw and moustache,sketch_009.dat
+10,Rohit Sharma,23,2023,Phone Theft,2,Delhi,At Large,Involved in mobile phone theft cases in crowded markets and metro stations.,Young man with round face and small nose,sketch_010.dat
+11,Vikram Desai,31,2022,Bank Fraud,3,Ahmedabad,Under Investigation,Linked to unauthorized banking transactions and phishing websites used to steal login credentials.,Male with oval face and long nose,sketch_011.dat
+12,George Thomas,45,2020,Illegal Trading,5,Kochi,At Large,Operates underground trading networks selling counterfeit electronic products in illegal markets.,Man with beard and wide face,sketch_012.dat
+13,Karan Malhotra,24,2023,Vehicle Theft,3,Chandigarh,At Large,Steals motorcycles from residential areas and sells them using fake registration numbers.,Young male with curly hair and narrow face,sketch_013.dat
+14,Imran Shaikh,29,2022,Robbery,4,Pune,At Large,Targets people withdrawing cash from ATMs and follows them before committing robbery.,Man with oval face and thick eyebrows,sketch_014.dat
+15,Ajay Reddy,30,2021,Burglary,3,Hyderabad,At Large,Breaks into houses during family vacations and steals electronics and jewelry.,Male with straight hair and sharp jawline,sketch_015.dat
+16,Nikhil Bansal,22,2023,Pickpocketing,2,Delhi,At Large,Often spotted in crowded railway stations targeting wallets and mobile phones.,Young man with round face and small eyes,sketch_016.dat
+17,Deepak Gupta,36,2022,Illegal Gambling,4,Jaipur,Under Investigation,Operates underground betting networks and organizes illegal gambling events.,Man with oval face and thick lips,sketch_017.dat
+18,Yusuf Ali,41,2019,Smuggling,5,Mumbai,At Large,Connected to smuggling electronic goods through coastal shipping routes.,Middle aged man with beard and square face,sketch_018.dat
+19,Sameer Khan,27,2023,Street Theft,3,Bhopal,At Large,Targets tourists in crowded areas and steals wallets bags and phones.,Young male with curly hair and narrow chin,sketch_019.dat
+20,Suresh Pillai,35,2020,Assault,4,Kochi,Arrested,Known for violent disputes in markets and nightlife areas.,Man with straight hair and thick eyebrows,sketch_020.dat
+21,Rajat Kapoor,32,2021,Vehicle Theft,3,Delhi,At Large,Steals parked vehicles from residential colonies and sells them with forged documents.,Male with round face and wide nose,sketch_021.dat
+22,Aakash Mehta,26,2023,Online Fraud,2,Mumbai,Under Investigation,Runs fake online shopping websites and collects payments without delivering products.,Young man with oval face and curly hair,sketch_022.dat
+23,Hassan Raza,38,2019,Extortion,6,Hyderabad,At Large,Threatens business owners for money and uses intimidation tactics.,Man with square face and moustache,sketch_023.dat
+24,Manish Yadav,28,2022,Robbery,3,Patna,At Large,Robbed convenience stores during late night hours using simple weapons.,Male with narrow face and sharp nose,sketch_024.dat
+25,Farhan Sheikh,40,2020,Drug Trafficking,5,Mumbai,At Large,Supplies narcotics to clubs and nightlife venues and maintains distribution networks.,Middle aged man with beard and curly hair,sketch_025.dat
+26,Ankit Jain,23,2023,Phone Theft,2,Delhi,At Large,Targets college students and metro passengers stealing smartphones quickly.,Young male with round face,sketch_026.dat
+27,Shahid Hussain,34,2021,Burglary,3,Hyderabad,At Large,Breaks into office buildings at night focusing on laptops and valuables.,Man with oval face and pointed chin,sketch_027.dat
+28,Victor Dsouza,41,2018,Illegal Arms Trade,6,Goa,Under Investigation,Suspected illegal firearm dealer supplying weapons across state borders.,Male with beard and square jaw,sketch_028.dat
+29,Ramesh Thakur,27,2023,Pickpocketing,3,Delhi,At Large,Works with pickpocket gangs in bus terminals markets and crowded areas.,Young man with curly hair,sketch_029.dat
+30,Kishore Naidu,33,2022,Street Robbery,4,Chennai,At Large,Targets pedestrians in poorly lit streets during night hours.,Man with round face and thick eyebrows,sketch_030.dat
